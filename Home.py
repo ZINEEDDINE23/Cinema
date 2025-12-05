@@ -75,7 +75,7 @@ def standardize_film_name(name):
 def load_data(file_path):
     
     try:
-        df = pd.read_csv("/Users/tahrizineeddine/Downloads/movie_association_rules.csv") 
+        df = pd.read_csv("movie_association_rules.csv") 
     except FileNotFoundError:
         st.error(f"Erreur: Le fichier 'movie_association_rules.csv' n'a pas été trouvé. Assurez-vous qu'il se trouve dans le répertoire racine du projet ou que le chemin d'accès est correct.")
         st.stop()

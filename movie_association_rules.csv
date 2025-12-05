@@ -1,0 +1,233 @@
+antecedents,consequents,support,confidence,lift
+"Return of the Jedi (1983), Raiders of the Lost Ark (1981)","Empire Strikes Back, The (1980), Star Wars (1977)",0.311770944,0.859649123,2.349707602
+"Empire Strikes Back, The (1980), Star Wars (1977)","Return of the Jedi (1983), Raiders of the Lost Ark (1981)",0.311770944,0.852173913,2.349707602
+"Raiders of the Lost Ark (1981), Star Wars (1977)","Return of the Jedi (1983), Empire Strikes Back, The (1980)",0.311770944,0.773684211,2.301527478
+"Return of the Jedi (1983), Empire Strikes Back, The (1980)","Raiders of the Lost Ark (1981), Star Wars (1977)",0.311770944,0.927444795,2.301527478
+"Return of the Jedi (1983), Raiders of the Lost Ark (1981), Star Wars (1977)","Empire Strikes Back, The (1980)",0.311770944,0.872403561,2.241625498
+"Empire Strikes Back, The (1980)","Return of the Jedi (1983), Raiders of the Lost Ark (1981), Star Wars (1977)",0.311770944,0.801089918,2.241625498
+"Empire Strikes Back, The (1980)","Return of the Jedi (1983), Raiders of the Lost Ark (1981)",0.312831389,0.803814714,2.216366302
+"Return of the Jedi (1983), Raiders of the Lost Ark (1981)","Empire Strikes Back, The (1980)",0.312831389,0.862573099,2.216366302
+"Empire Strikes Back, The (1980)","Raiders of the Lost Ark (1981), Star Wars (1977)",0.335100742,0.861035422,2.136727377
+"Raiders of the Lost Ark (1981), Star Wars (1977)","Empire Strikes Back, The (1980)",0.335100742,0.831578947,2.136727377
+"Return of the Jedi (1983), Empire Strikes Back, The (1980), Star Wars (1977)",Raiders of the Lost Ark (1981),0.311770944,0.933333333,2.095555556
+Raiders of the Lost Ark (1981),"Return of the Jedi (1983), Empire Strikes Back, The (1980), Star Wars (1977)",0.311770944,0.7,2.095555556
+"Return of the Jedi (1983), Empire Strikes Back, The (1980)",Raiders of the Lost Ark (1981),0.312831389,0.930599369,2.089417155
+Raiders of the Lost Ark (1981),"Return of the Jedi (1983), Empire Strikes Back, The (1980)",0.312831389,0.702380952,2.089417155
+"Empire Strikes Back, The (1980), Star Wars (1977)",Raiders of the Lost Ark (1981),0.335100742,0.915942029,2.056507937
+Raiders of the Lost Ark (1981),"Empire Strikes Back, The (1980), Star Wars (1977)",0.335100742,0.752380952,2.056507937
+Mission: Impossible (1996),Independence Day (ID4) (1996),0.332979852,0.912790698,2.006437361
+Independence Day (ID4) (1996),Mission: Impossible (1996),0.332979852,0.731934732,2.006437361
+"Empire Strikes Back, The (1980)",Raiders of the Lost Ark (1981),0.346765642,0.891008174,2.000525496
+Raiders of the Lost Ark (1981),"Empire Strikes Back, The (1980)",0.346765642,0.778571429,2.000525496
+"Pulp Fiction (1994), Star Wars (1977)",Raiders of the Lost Ark (1981),0.306468717,0.875757576,1.966284271
+Raiders of the Lost Ark (1981),"Pulp Fiction (1994), Star Wars (1977)",0.306468717,0.688095238,1.966284271
+Indiana Jones and the Last Crusade (1989),Raiders of the Lost Ark (1981),0.306468717,0.873111782,1.960343835
+Raiders of the Lost Ark (1981),Indiana Jones and the Last Crusade (1989),0.306468717,0.688095238,1.960343835
+"Silence of the Lambs, The (1991), Star Wars (1977)",Raiders of the Lost Ark (1981),0.308589608,0.868656716,1.950341151
+Raiders of the Lost Ark (1981),"Silence of the Lambs, The (1991), Star Wars (1977)",0.308589608,0.692857143,1.950341151
+Back to the Future (1985),Raiders of the Lost Ark (1981),0.316012725,0.851428571,1.911659864
+Raiders of the Lost Ark (1981),Back to the Future (1985),0.316012725,0.70952381,1.911659864
+Raiders of the Lost Ark (1981),"Fugitive, The (1993)",0.303287381,0.680952381,1.911125283
+"Fugitive, The (1993)",Raiders of the Lost Ark (1981),0.303287381,0.851190476,1.911125283
+"Silence of the Lambs, The (1991)","Raiders of the Lost Ark (1981), Star Wars (1977)",0.308589608,0.746153846,1.851639676
+"Raiders of the Lost Ark (1981), Star Wars (1977)","Silence of the Lambs, The (1991)",0.308589608,0.765789474,1.851639676
+"Silence of the Lambs, The (1991)",Pulp Fiction (1994),0.319194062,0.771794872,1.84721463
+Pulp Fiction (1994),"Silence of the Lambs, The (1991)",0.319194062,0.763959391,1.84721463
+"Raiders of the Lost Ark (1981), Star Wars (1977)",Pulp Fiction (1994),0.306468717,0.760526316,1.820244456
+Pulp Fiction (1994),"Raiders of the Lost Ark (1981), Star Wars (1977)",0.306468717,0.733502538,1.820244456
+"Silence of the Lambs, The (1991)",Raiders of the Lost Ark (1981),0.329798515,0.797435897,1.790433455
+Raiders of the Lost Ark (1981),"Silence of the Lambs, The (1991)",0.329798515,0.74047619,1.790433455
+Pulp Fiction (1994),Raiders of the Lost Ark (1981),0.332979852,0.796954315,1.789352188
+Raiders of the Lost Ark (1981),Pulp Fiction (1994),0.332979852,0.747619048,1.789352188
+"Raiders of the Lost Ark (1981), Empire Strikes Back, The (1980)","Return of the Jedi (1983), Star Wars (1977)",0.311770944,0.899082569,1.76632263
+"Return of the Jedi (1983), Star Wars (1977)","Raiders of the Lost Ark (1981), Empire Strikes Back, The (1980)",0.311770944,0.6125,1.76632263
+"Rock, The (1996)",Independence Day (ID4) (1996),0.317073171,0.791005291,1.738736572
+Independence Day (ID4) (1996),"Rock, The (1996)",0.317073171,0.696969697,1.738736572
+"Raiders of the Lost Ark (1981), Empire Strikes Back, The (1980), Star Wars (1977)",Return of the Jedi (1983),0.311770944,0.930379747,1.730469628
+Return of the Jedi (1983),"Raiders of the Lost Ark (1981), Empire Strikes Back, The (1980), Star Wars (1977)",0.311770944,0.579881657,1.730469628
+"Star Trek: First Contact (1996), Star Wars (1977)",Return of the Jedi (1983),0.306468717,0.914556962,1.701039872
+Return of the Jedi (1983),"Star Trek: First Contact (1996), Star Wars (1977)",0.306468717,0.570019724,1.701039872
+"Empire Strikes Back, The (1980), Star Wars (1977)",Return of the Jedi (1983),0.334040297,0.913043478,1.698224852
+Return of the Jedi (1983),"Empire Strikes Back, The (1980), Star Wars (1977)",0.334040297,0.621301775,1.698224852
+"Return of the Jedi (1983), Star Wars (1977)","Empire Strikes Back, The (1980)",0.334040297,0.65625,1.686222752
+"Empire Strikes Back, The (1980)","Return of the Jedi (1983), Star Wars (1977)",0.334040297,0.858310627,1.686222752
+"Independence Day (ID4) (1996), Star Wars (1977)",Return of the Jedi (1983),0.346765642,0.903314917,1.680130112
+Return of the Jedi (1983),"Independence Day (ID4) (1996), Star Wars (1977)",0.346765642,0.644970414,1.680130112
+"Raiders of the Lost Ark (1981), Empire Strikes Back, The (1980)",Return of the Jedi (1983),0.312831389,0.902140673,1.677946064
+Return of the Jedi (1983),"Raiders of the Lost Ark (1981), Empire Strikes Back, The (1980)",0.312831389,0.581854043,1.677946064
+"Twelve Monkeys (1995), Star Wars (1977)",Return of the Jedi (1983),0.305408271,0.888888889,1.653298269
+Return of the Jedi (1983),"Twelve Monkeys (1995), Star Wars (1977)",0.305408271,0.568047337,1.653298269
+"Raiders of the Lost Ark (1981), Star Wars (1977)",Return of the Jedi (1983),0.357370095,0.886842105,1.649491332
+Return of the Jedi (1983),"Raiders of the Lost Ark (1981), Star Wars (1977)",0.357370095,0.66469428,1.649491332
+"Toy Story (1995), Star Wars (1977)",Return of the Jedi (1983),0.353128314,0.874015748,1.625634813
+Return of the Jedi (1983),"Toy Story (1995), Star Wars (1977)",0.353128314,0.656804734,1.625634813
+Star Wars (1977),"Return of the Jedi (1983), Raiders of the Lost Ark (1981), Empire Strikes Back, The (1980)",0.311770944,0.504288165,1.612012676
+"Return of the Jedi (1983), Raiders of the Lost Ark (1981), Empire Strikes Back, The (1980)",Star Wars (1977),0.311770944,0.996610169,1.612012676
+Star Wars (1977),"Return of the Jedi (1983), Empire Strikes Back, The (1980)",0.334040297,0.540308748,1.607290692
+"Return of the Jedi (1983), Empire Strikes Back, The (1980)",Star Wars (1977),0.334040297,0.993690852,1.607290692
+"Empire Strikes Back, The (1980)",Return of the Jedi (1983),0.336161188,0.863760218,1.606559932
+Return of the Jedi (1983),"Empire Strikes Back, The (1980)",0.336161188,0.625246548,1.606559932
+Return of the Jedi (1983),"Pulp Fiction (1994), Star Wars (1977)",0.302226935,0.562130178,1.606329568
+"Pulp Fiction (1994), Star Wars (1977)",Return of the Jedi (1983),0.302226935,0.863636364,1.606329568
+"Silence of the Lambs, The (1991), Star Wars (1977)",Return of the Jedi (1983),0.306468717,0.862686567,1.604562984
+Return of the Jedi (1983),"Silence of the Lambs, The (1991), Star Wars (1977)",0.306468717,0.570019724,1.604562984
+"Return of the Jedi (1983), Pulp Fiction (1994)",Star Wars (1977),0.302226935,0.98615917,1.595108228
+Star Wars (1977),"Return of the Jedi (1983), Pulp Fiction (1994)",0.302226935,0.488850772,1.595108228
+"Rock, The (1996)",Toy Story (1995),0.306468717,0.764550265,1.595068362
+Toy Story (1995),"Rock, The (1996)",0.306468717,0.639380531,1.595068362
+"Return of the Jedi (1983), Raiders of the Lost Ark (1981)",Star Wars (1977),0.357370095,0.985380117,1.593848114
+Star Wars (1977),"Return of the Jedi (1983), Raiders of the Lost Ark (1981)",0.357370095,0.578044597,1.593848114
+Return of the Jedi (1983),Indiana Jones and the Last Crusade (1989),0.300106045,0.558185404,1.590238176
+Indiana Jones and the Last Crusade (1989),Return of the Jedi (1983),0.300106045,0.854984894,1.590238176
+Return of the Jedi (1983),"Contact (1997), Star Wars (1977)",0.302226935,0.562130178,1.587092088
+"Contact (1997), Star Wars (1977)",Return of the Jedi (1983),0.302226935,0.853293413,1.587092088
+"Return of the Jedi (1983), Toy Story (1995)",Star Wars (1977),0.353128314,0.979411765,1.58419433
+Star Wars (1977),"Return of the Jedi (1983), Toy Story (1995)",0.353128314,0.571183533,1.58419433
+"Return of the Jedi (1983), Silence of the Lambs, The (1991)",Star Wars (1977),0.306468717,0.976351351,1.579244124
+Star Wars (1977),"Return of the Jedi (1983), Silence of the Lambs, The (1991)",0.306468717,0.495711835,1.579244124
+"Return of the Jedi (1983), Twelve Monkeys (1995)",Star Wars (1977),0.305408271,0.976271186,1.579114458
+Star Wars (1977),"Return of the Jedi (1983), Twelve Monkeys (1995)",0.305408271,0.493996569,1.579114458
+Raiders of the Lost Ark (1981),"Return of the Jedi (1983), Star Wars (1977)",0.357370095,0.802380952,1.576344246
+"Return of the Jedi (1983), Star Wars (1977)",Raiders of the Lost Ark (1981),0.357370095,0.702083333,1.576344246
+"Return of the Jedi (1983), Godfather, The (1972)",Star Wars (1977),0.319194062,0.970967742,1.570536159
+Star Wars (1977),"Return of the Jedi (1983), Godfather, The (1972)",0.319194062,0.516295026,1.570536159
+"Return of the Jedi (1983), Star Trek: First Contact (1996)",Star Wars (1977),0.306468717,0.969798658,1.56864517
+Star Wars (1977),"Return of the Jedi (1983), Star Trek: First Contact (1996)",0.306468717,0.495711835,1.56864517
+"Godfather, The (1972), Star Wars (1977)",Return of the Jedi (1983),0.319194062,0.843137255,1.568202034
+Return of the Jedi (1983),"Godfather, The (1972), Star Wars (1977)",0.319194062,0.593688363,1.568202034
+"Raiders of the Lost Ark (1981), Empire Strikes Back, The (1980)",Star Wars (1977),0.335100742,0.966360856,1.563084541
+Star Wars (1977),"Raiders of the Lost Ark (1981), Empire Strikes Back, The (1980)",0.335100742,0.542024014,1.563084541
+"Return of the Jedi (1983), Independence Day (ID4) (1996)",Star Wars (1977),0.346765642,0.96460177,1.560239226
+Star Wars (1977),"Return of the Jedi (1983), Independence Day (ID4) (1996)",0.346765642,0.560891938,1.560239226
+"Fargo (1996), Star Wars (1977)",Return of the Jedi (1983),0.349946978,0.837563452,1.55783498
+Return of the Jedi (1983),"Fargo (1996), Star Wars (1977)",0.349946978,0.650887574,1.55783498
+Star Trek: First Contact (1996),"Return of the Jedi (1983), Star Wars (1977)",0.306468717,0.791780822,1.555519406
+"Return of the Jedi (1983), Star Wars (1977)",Star Trek: First Contact (1996),0.306468717,0.602083333,1.555519406
+Star Wars (1977),"Return of the Jedi (1983), Contact (1997)",0.302226935,0.488850772,1.546933818
+"Return of the Jedi (1983), Contact (1997)",Star Wars (1977),0.302226935,0.956375839,1.546933818
+"Return of the Jedi (1983), Fargo (1996)",Star Wars (1977),0.349946978,0.953757225,1.542698222
+Star Wars (1977),"Return of the Jedi (1983), Fargo (1996)",0.349946978,0.566037736,1.542698222
+Return of the Jedi (1983),Star Wars (1977),0.509013786,0.946745562,1.531356887
+Star Wars (1977),Return of the Jedi (1983),0.509013786,0.823327616,1.531356887
+Independence Day (ID4) (1996),Toy Story (1995),0.332979852,0.731934732,1.527023124
+Toy Story (1995),Independence Day (ID4) (1996),0.332979852,0.694690265,1.527023124
+"Empire Strikes Back, The (1980)",Star Wars (1977),0.365853659,0.940054496,1.520534116
+Star Wars (1977),"Empire Strikes Back, The (1980)",0.365853659,0.591766724,1.520534116
+Return of the Jedi (1983),Back to the Future (1985),0.303287381,0.564102564,1.51985348
+Back to the Future (1985),Return of the Jedi (1983),0.303287381,0.817142857,1.51985348
+Star Trek: First Contact (1996),Return of the Jedi (1983),0.316012725,0.816438356,1.518543136
+Return of the Jedi (1983),Star Trek: First Contact (1996),0.316012725,0.587771203,1.518543136
+Twelve Monkeys (1995),Fargo (1996),0.339342524,0.816326531,1.515346296
+Fargo (1996),Twelve Monkeys (1995),0.339342524,0.62992126,1.515346296
+Raiders of the Lost Ark (1981),Return of the Jedi (1983),0.362672322,0.814285714,1.514539307
+Return of the Jedi (1983),Raiders of the Lost Ark (1981),0.362672322,0.674556213,1.514539307
+"Silence of the Lambs, The (1991), Raiders of the Lost Ark (1981)",Star Wars (1977),0.308589608,0.935691318,1.513476695
+Star Wars (1977),"Silence of the Lambs, The (1991), Raiders of the Lost Ark (1981)",0.308589608,0.499142367,1.513476695
+"Fargo (1996), Star Wars (1977)",Toy Story (1995),0.30116649,0.720812183,1.503818337
+Toy Story (1995),"Fargo (1996), Star Wars (1977)",0.30116649,0.628318584,1.503818337
+Independence Day (ID4) (1996),"Return of the Jedi (1983), Star Wars (1977)",0.346765642,0.762237762,1.497479604
+"Return of the Jedi (1983), Star Wars (1977)",Independence Day (ID4) (1996),0.346765642,0.68125,1.497479604
+"Raiders of the Lost Ark (1981), Pulp Fiction (1994)",Star Wars (1977),0.306468717,0.920382166,1.488714206
+Star Wars (1977),"Raiders of the Lost Ark (1981), Pulp Fiction (1994)",0.306468717,0.495711835,1.488714206
+Indiana Jones and the Last Crusade (1989),Star Wars (1977),0.322375398,0.918429003,1.485554974
+Star Wars (1977),Indiana Jones and the Last Crusade (1989),0.322375398,0.521440823,1.485554974
+Independence Day (ID4) (1996),Return of the Jedi (1983),0.359490986,0.79020979,1.469759038
+Return of the Jedi (1983),Independence Day (ID4) (1996),0.359490986,0.668639053,1.469759038
+Raiders of the Lost Ark (1981),Star Wars (1977),0.402969247,0.904761905,1.463448501
+Star Wars (1977),Raiders of the Lost Ark (1981),0.402969247,0.651801029,1.463448501
+"Silence of the Lambs, The (1991)","Return of the Jedi (1983), Star Wars (1977)",0.306468717,0.741025641,1.455806624
+"Return of the Jedi (1983), Star Wars (1977)","Silence of the Lambs, The (1991)",0.306468717,0.602083333,1.455806624
+Toy Story (1995),"Return of the Jedi (1983), Star Wars (1977)",0.353128314,0.736725664,1.44735896
+"Return of the Jedi (1983), Star Wars (1977)",Toy Story (1995),0.353128314,0.69375,1.44735896
+Twelve Monkeys (1995),"Return of the Jedi (1983), Star Wars (1977)",0.305408271,0.734693878,1.443367347
+"Return of the Jedi (1983), Star Wars (1977)",Twelve Monkeys (1995),0.305408271,0.6,1.443367347
+"Rock, The (1996)",Return of the Jedi (1983),0.310710498,0.775132275,1.441715455
+Return of the Jedi (1983),"Rock, The (1996)",0.310710498,0.57790927,1.441715455
+"Godfather, The (1972)","Return of the Jedi (1983), Star Wars (1977)",0.319194062,0.728813559,1.431814972
+"Return of the Jedi (1983), Star Wars (1977)","Godfather, The (1972)",0.319194062,0.627083333,1.431814972
+Forrest Gump (1994),Star Wars (1977),0.30116649,0.884735202,1.431055396
+Star Wars (1977),Forrest Gump (1994),0.30116649,0.487135506,1.431055396
+"Fugitive, The (1993)",Star Wars (1977),0.31495228,0.883928571,1.429750674
+Star Wars (1977),"Fugitive, The (1993)",0.31495228,0.509433962,1.429750674
+Back to the Future (1985),Star Wars (1977),0.327677625,0.882857143,1.428017643
+Star Wars (1977),Back to the Future (1985),0.327677625,0.530017153,1.428017643
+"Return of the Jedi (1983), Star Wars (1977)",Pulp Fiction (1994),0.302226935,0.59375,1.421081853
+Pulp Fiction (1994),"Return of the Jedi (1983), Star Wars (1977)",0.302226935,0.723350254,1.421081853
+"Princess Bride, The (1987)",Star Wars (1977),0.30116649,0.87654321,1.417804883
+Star Wars (1977),"Princess Bride, The (1987)",0.30116649,0.487135506,1.417804883
+Fargo (1996),Jerry Maguire (1996),0.310710498,0.576771654,1.416394972
+Jerry Maguire (1996),Fargo (1996),0.310710498,0.763020833,1.416394972
+"Toy Story (1995), Fargo (1996)",Star Wars (1977),0.30116649,0.873846154,1.413442407
+Star Wars (1977),"Toy Story (1995), Fargo (1996)",0.30116649,0.487135506,1.413442407
+"Silence of the Lambs, The (1991)",Return of the Jedi (1983),0.313891835,0.758974359,1.411662368
+Return of the Jedi (1983),"Silence of the Lambs, The (1991)",0.313891835,0.58382643,1.411662368
+Star Trek: First Contact (1996),Star Wars (1977),0.335100742,0.865753425,1.400352452
+Star Wars (1977),Star Trek: First Contact (1996),0.335100742,0.542024014,1.400352452
+Twelve Monkeys (1995),Return of the Jedi (1983),0.312831389,0.75255102,1.399715212
+Return of the Jedi (1983),Twelve Monkeys (1995),0.312831389,0.581854043,1.399715212
+Toy Story (1995),Return of the Jedi (1983),0.360551432,0.752212389,1.399085371
+Return of the Jedi (1983),Toy Story (1995),0.360551432,0.67061144,1.399085371
+"Godfather, The (1972)",Star Wars (1977),0.378579003,0.86440678,1.398174259
+Star Wars (1977),"Godfather, The (1972)",0.378579003,0.612349914,1.398174259
+Return of the Jedi (1983),"Godfather, The (1972)",0.32873807,0.611439842,1.396096298
+"Godfather, The (1972)",Return of the Jedi (1983),0.32873807,0.750605327,1.396096298
+"Rock, The (1996)",Fargo (1996),0.30116649,0.751322751,1.394679832
+Fargo (1996),"Rock, The (1996)",0.30116649,0.559055118,1.394679832
+Star Wars (1977),"Silence of the Lambs, The (1991)",0.355249205,0.574614065,1.389387342
+"Silence of the Lambs, The (1991)",Star Wars (1977),0.355249205,0.858974359,1.389387342
+"Toy Story (1995), Star Wars (1977)",Fargo (1996),0.30116649,0.745406824,1.383698101
+Fargo (1996),"Toy Story (1995), Star Wars (1977)",0.30116649,0.559055118,1.383698101
+"Silence of the Lambs, The (1991)",Fargo (1996),0.307529162,0.743589744,1.380325056
+Fargo (1996),"Silence of the Lambs, The (1991)",0.307529162,0.570866142,1.380325056
+Pulp Fiction (1994),Fargo (1996),0.309650053,0.741116751,1.375734442
+Fargo (1996),Pulp Fiction (1994),0.309650053,0.57480315,1.375734442
+Independence Day (ID4) (1996),Star Wars (1977),0.38388123,0.843822844,1.364879831
+Star Wars (1977),Independence Day (ID4) (1996),0.38388123,0.620926244,1.364879831
+Pulp Fiction (1994),Return of the Jedi (1983),0.306468717,0.733502538,1.364285786
+Return of the Jedi (1983),Pulp Fiction (1994),0.306468717,0.570019724,1.364285786
+Mission: Impossible (1996),Star Wars (1977),0.307529162,0.843023256,1.363586501
+Star Wars (1977),Mission: Impossible (1996),0.307529162,0.497427101,1.363586501
+Toy Story (1995),Star Wars (1977),0.404029692,0.842920354,1.363420058
+Star Wars (1977),Toy Story (1995),0.404029692,0.653516295,1.363420058
+Pulp Fiction (1994),Star Wars (1977),0.349946978,0.837563452,1.354755292
+Star Wars (1977),Pulp Fiction (1994),0.349946978,0.566037736,1.354755292
+Independence Day (ID4) (1996),Fargo (1996),0.32873807,0.722610723,1.341381715
+Fargo (1996),Independence Day (ID4) (1996),0.32873807,0.61023622,1.341381715
+Twelve Monkeys (1995),Star Wars (1977),0.343584305,0.826530612,1.336909721
+Star Wars (1977),Twelve Monkeys (1995),0.343584305,0.555746141,1.336909721
+"Rock, The (1996)",Star Wars (1977),0.330858961,0.825396825,1.335075826
+Star Wars (1977),"Rock, The (1996)",0.330858961,0.53516295,1.335075826
+Toy Story (1995),Fargo (1996),0.344644751,0.719026549,1.334728416
+Fargo (1996),Toy Story (1995),0.344644751,0.63976378,1.334728416
+"Godfather, The (1972)",Fargo (1996),0.313891835,0.716707022,1.33042268
+Fargo (1996),"Godfather, The (1972)",0.313891835,0.582677165,1.33042268
+Air Force One (1997),Contact (1997),0.322375398,0.705336427,1.306743125
+Contact (1997),Air Force One (1997),0.322375398,0.597249509,1.306743125
+Liar Liar (1997),Air Force One (1997),0.302226935,0.587628866,1.285693783
+Air Force One (1997),Liar Liar (1997),0.302226935,0.6612529,1.285693783
+"Return of the Jedi (1983), Star Wars (1977)",Fargo (1996),0.349946978,0.6875,1.276205709
+Fargo (1996),"Return of the Jedi (1983), Star Wars (1977)",0.349946978,0.649606299,1.276205709
+Raiders of the Lost Ark (1981),Fargo (1996),0.304347826,0.683333333,1.268471129
+Fargo (1996),Raiders of the Lost Ark (1981),0.304347826,0.56496063,1.268471129
+Return of the Jedi (1983),Fargo (1996),0.366914104,0.682445759,1.266823526
+Fargo (1996),Return of the Jedi (1983),0.366914104,0.681102362,1.266823526
+Fargo (1996),Star Wars (1977),0.417815483,0.775590551,1.254514391
+Star Wars (1977),Fargo (1996),0.417815483,0.675814751,1.254514391
+Scream (1996),Liar Liar (1997),0.326617179,0.644351464,1.252831816
+Liar Liar (1997),Scream (1996),0.326617179,0.635051546,1.252831816
+Jerry Maguire (1996),Star Wars (1977),0.313891835,0.770833333,1.246819611
+Star Wars (1977),Jerry Maguire (1996),0.313891835,0.507718696,1.246819611
+Liar Liar (1997),Contact (1997),0.32873807,0.639175258,1.184169485
+Contact (1997),Liar Liar (1997),0.32873807,0.609037328,1.184169485
+Scream (1996),Contact (1997),0.323435843,0.638075314,1.182131672
+Contact (1997),Scream (1996),0.323435843,0.599214145,1.182131672
+"English Patient, The (1996)",Contact (1997),0.318133616,0.623700624,1.15550037
+Contact (1997),"English Patient, The (1996)",0.318133616,0.589390963,1.15550037
+"Return of the Jedi (1983), Star Wars (1977)",Contact (1997),0.302226935,0.59375,1.100012279
+Contact (1997),"Return of the Jedi (1983), Star Wars (1977)",0.302226935,0.559921415,1.100012279
+Return of the Jedi (1983),Contact (1997),0.316012725,0.587771203,1.088935647
+Contact (1997),Return of the Jedi (1983),0.316012725,0.58546169,1.088935647
+Star Wars (1977),Contact (1997),0.354188759,0.572898799,1.061382255
+Contact (1997),Star Wars (1977),0.354188759,0.656188605,1.061382255
+Liar Liar (1997),Star Wars (1977),0.327677625,0.637113402,1.030528196
+Star Wars (1977),Liar Liar (1997),0.327677625,0.530017153,1.030528196
